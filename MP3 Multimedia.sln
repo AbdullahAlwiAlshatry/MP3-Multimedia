@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33815.320
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MP3 Multimedia", "MP3 Multimedia\MP3 Multimedia.csproj", "{FEE08C4F-D35B-4C5C-BE92-62EE11879403}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FEE08C4F-D35B-4C5C-BE92-62EE11879403}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEE08C4F-D35B-4C5C-BE92-62EE11879403}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEE08C4F-D35B-4C5C-BE92-62EE11879403}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEE08C4F-D35B-4C5C-BE92-62EE11879403}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {53AA4A7D-8ACA-4A6F-AB9B-6AF0A95EDB5B}
+	EndGlobalSection
+EndGlobal

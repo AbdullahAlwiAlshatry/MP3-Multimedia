@@ -1,0 +1,28 @@
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\bin\Debug\MP3 Multimedia.exe.config
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\bin\Debug\MP3 Multimedia.exe
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\bin\Debug\MP3 Multimedia.pdb
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\bin\Debug\NAudio.dll
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\bin\Debug\NAudio.xml
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.AssemblyReference.cache
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.SuggestedBindingRedirects.cache
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3_Multimedia.Form1.resources
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3_Multimedia.Properties.Resources.resources
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.GenerateResource.cache
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.CoreCompileInputs.cache
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.CopyComplete
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.exe
+C:\Users\M\Desktop\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.pdb
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\bin\Debug\MP3 Multimedia.exe.config
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\bin\Debug\MP3 Multimedia.exe
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\bin\Debug\MP3 Multimedia.pdb
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\bin\Debug\NAudio.dll
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\bin\Debug\NAudio.xml
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.AssemblyReference.cache
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.SuggestedBindingRedirects.cache
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3_Multimedia.Form1.resources
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3_Multimedia.Properties.Resources.resources
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.GenerateResource.cache
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.CoreCompileInputs.cache
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.csproj.CopyComplete
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.exe
+C:\Users\M\Desktop\برامج جامعة التكنولوجيا\MP3 Multimedia\MP3 Multimedia\obj\Debug\MP3 Multimedia.pdb
